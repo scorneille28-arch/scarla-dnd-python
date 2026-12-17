@@ -21,7 +21,7 @@ if __name__ == '__main__':
 
     print('Your name is ' + name + ' and your role is ' + role + '.')
     print_dramatic_text('Our adventure begins a small little cottage on a west side ...')
-    print_dramatic_text('You are know as a  ...')
+    print_dramatic_text('You are know as a one of the best flower makers on the west side and the king as heard about your work. He likes it so much that he wants you to do the flower arrganments for his daughters weeding ...')
 
     lives = 8
 
