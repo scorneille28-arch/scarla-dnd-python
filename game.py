@@ -20,8 +20,23 @@ if __name__ == '__main__':
     role = input('Role: ')
 
     print('Your name is ' + name + ' and your role is ' + role + '.')
-    print_dramatic_text('Our adventure begins in a shady tavern ...')
+    print_dramatic_text('Our adventure begins a small little cottage on a west side ...')
+    print_dramatic_text('You are know as a  ...')
+
+    lives = 8
 
     input('Press Enter to roll a d6.')
     roll = random.randint(1, 6)
     draw_d6(roll)
+
+    if roll == 1 or roll == 2:
+        print_dramatic_text('ouch! you lost 2 lives!')
+        lives -= 2
+    elif roll == 3 or roll == 4:
+        print('you survived ... but lost 1 life.')
+        lives -= 1
+    else:
+        print('immaculate! you lost 0 lives!')
+
+    print(f'you have {lives} lives left!')
+
